@@ -1,0 +1,6 @@
+{
+  "name": "Welders' Treasure Pack",
+  "description": "Over 4,000 ready-to-build metalwork and welding plans with exact measurements, material lists, costs, and selling prices for South African workshops.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
